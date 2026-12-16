@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="826" viewBox="0 0 1120 826" role="img" aria-labelledby="title desc">
+<title id="title">Arquitetura do Memory AI Framework</title>
+<desc id="desc">Claude Code, Codex e outros agentes se conectam por MCP, API ou adaptadores ao Memory Framework. Seus seis módulos gerenciam, recuperam e consolidam eventos, decisões, tarefas, conhecimento e checkpoints na memória persistente compartilhada.</desc>
+<defs>
+<linearGradient id="bg" x2="100%" y2="100%"><stop stop-color="#151e38"/><stop offset="1" stop-color="#0b1122"/></linearGradient>
+<marker id="chevron" markerWidth="8" markerHeight="8" refX="5.3" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M2 1l3.3 3L2 7" fill="none" stroke="#8195bb" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect x="1" y="1" width="1118" height="824" rx="30" fill="url(#bg)" stroke="#435272" stroke-width="2"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="54" y="58" fill="#f4f7ff" font-size="36" font-weight="700" text-anchor="start" letter-spacing="1.1">MEMORY AI FRAMEWORK</text>
+<text x="55" y="86" fill="#bccbeb" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">Continue a mesma tarefa ao trocar de agente</text>
+<rect x="54" y="112" width="1012" height="111" rx="18" fill="#111f38" stroke="#31547a" stroke-width="1.5"/>
+<rect x="72" y="128" width="38" height="30" rx="8" fill="#31547a"/>
+<text x="91" y="149" fill="#8ddcff" font-size="14" font-weight="700" text-anchor="middle" letter-spacing="0">01</text>
+<text x="123" y="150" fill="#8ddcff" font-size="16" font-weight="700" text-anchor="start" letter-spacing="1.15">AGENTES DE IA</text>
+<rect x="76" y="169" width="314" height="40" rx="10" fill="#1b3552" stroke="#386887" stroke-width="1"/>
+<text x="233.0" y="196.0" fill="#f4f7ff" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">Claude Code</text>
+<rect x="403" y="169" width="314" height="40" rx="10" fill="#1b3552" stroke="#386887" stroke-width="1"/>
+<text x="560.0" y="196.0" fill="#f4f7ff" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">Codex</text>
+<rect x="730" y="169" width="314" height="40" rx="10" fill="#1b3552" stroke="#386887" stroke-width="1"/>
+<text x="887.0" y="196.0" fill="#f4f7ff" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">Outros agentes</text>
+<path d="M560 229V251" fill="none" stroke="#8195bb" stroke-width="1.5" marker-start="url(#chevron)" marker-end="url(#chevron)"/>
+<text x="580" y="245.0" fill="#b4c4e2" font-size="13" font-weight="500" text-anchor="start" letter-spacing="0">salvar e retomar</text>
+<rect x="54" y="257" width="1012" height="111" rx="18" fill="#231c38" stroke="#59447a" stroke-width="1.5"/>
+<rect x="72" y="273" width="38" height="30" rx="8" fill="#59447a"/>
+<text x="91" y="294" fill="#d6b4ff" font-size="14" font-weight="700" text-anchor="middle" letter-spacing="0">02</text>
+<text x="123" y="295" fill="#d6b4ff" font-size="16" font-weight="700" text-anchor="start" letter-spacing="1.15">INTERFACE UNIVERSAL DE COMUNICAÇÃO</text>
+<rect x="76" y="314" width="314" height="40" rx="10" fill="#36264d" stroke="#6b5090" stroke-width="1"/>
+<text x="233.0" y="341.0" fill="#f4f7ff" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">MCP</text>
+<rect x="403" y="314" width="314" height="40" rx="10" fill="#36264d" stroke="#6b5090" stroke-width="1"/>
+<text x="560.0" y="341.0" fill="#f4f7ff" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">API</text>
+<rect x="730" y="314" width="314" height="40" rx="10" fill="#36264d" stroke="#6b5090" stroke-width="1"/>
+<text x="887.0" y="341.0" fill="#f4f7ff" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">Adaptadores</text>
+<path d="M560 374V396" fill="none" stroke="#8195bb" stroke-width="1.5" marker-start="url(#chevron)" marker-end="url(#chevron)"/>
+<text x="580" y="390.0" fill="#b4c4e2" font-size="13" font-weight="500" text-anchor="start" letter-spacing="0">trocar contexto</text>
+<rect x="54" y="402" width="1012" height="205" rx="18" fill="#2a201f" stroke="#785339" stroke-width="1.5"/>
+<rect x="72" y="418" width="38" height="30" rx="8" fill="#785339"/>
+<text x="91" y="439" fill="#ffc594" font-size="14" font-weight="700" text-anchor="middle" letter-spacing="0">03</text>
+<text x="123" y="440" fill="#ffc594" font-size="16" font-weight="700" text-anchor="start" letter-spacing="1.15">MEMORY FRAMEWORK</text>
+<text x="76" y="471" fill="#eed8c9" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0">Gerenciar, recuperar e consolidar memórias</text>
+<rect x="76" y="488" width="314" height="43" rx="10" fill="#3b2b28" stroke="#805943" stroke-width="1"/>
+<text x="233.0" y="516.5" fill="#f4f7ff" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">Motor de memória</text>
+<rect x="403" y="488" width="314" height="43" rx="10" fill="#3b2b28" stroke="#805943" stroke-width="1"/>
+<text x="560.0" y="516.5" fill="#f4f7ff" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">Gerenciador de sessões</text>
+<rect x="730" y="488" width="314" height="43" rx="10" fill="#3b2b28" stroke="#805943" stroke-width="1"/>
+<text x="887.0" y="516.5" fill="#f4f7ff" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">Consolidação de memória</text>
+<rect x="76" y="542" width="314" height="43" rx="10" fill="#3b2b28" stroke="#805943" stroke-width="1"/>
+<text x="233.0" y="570.5" fill="#f4f7ff" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">Gerenciador de contexto</text>
+<rect x="403" y="542" width="314" height="43" rx="10" fill="#3b2b28" stroke="#805943" stroke-width="1"/>
+<text x="560.0" y="570.5" fill="#f4f7ff" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">Motor de recuperação</text>
+<rect x="730" y="542" width="314" height="43" rx="10" fill="#3b2b28" stroke="#805943" stroke-width="1"/>
+<text x="887.0" y="570.5" fill="#f4f7ff" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">Controle de integridade</text>
+<path d="M560 613V635" fill="none" stroke="#8195bb" stroke-width="1.5" marker-start="url(#chevron)" marker-end="url(#chevron)"/>
+<text x="580" y="629.0" fill="#b4c4e2" font-size="13" font-weight="500" text-anchor="start" letter-spacing="0">ler e gravar</text>
+<rect x="54" y="641" width="1012" height="121" rx="18" fill="#152c2a" stroke="#3c695c" stroke-width="1.5"/>
+<rect x="72" y="657" width="38" height="30" rx="8" fill="#3c695c"/>
+<text x="91" y="678" fill="#97f0cd" font-size="14" font-weight="700" text-anchor="middle" letter-spacing="0">04</text>
+<text x="123" y="679" fill="#97f0cd" font-size="16" font-weight="700" text-anchor="start" letter-spacing="1.15">MEMÓRIA PERSISTENTE COMPARTILHADA</text>
+<rect x="76" y="703" width="188" height="43" rx="10" fill="#1f3c36" stroke="#498474" stroke-width="1"/>
+<text x="170.0" y="731.5" fill="#f4f7ff" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">Eventos</text>
+<rect x="271" y="703" width="188" height="43" rx="10" fill="#1f3c36" stroke="#498474" stroke-width="1"/>
+<text x="365.0" y="731.5" fill="#f4f7ff" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">Decisões</text>
+<rect x="466" y="703" width="188" height="43" rx="10" fill="#1f3c36" stroke="#498474" stroke-width="1"/>
+<text x="560.0" y="731.5" fill="#f4f7ff" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">Tarefas</text>
+<rect x="661" y="703" width="188" height="43" rx="10" fill="#1f3c36" stroke="#498474" stroke-width="1"/>
+<text x="755.0" y="731.5" fill="#f4f7ff" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">Conhecimento</text>
+<rect x="856" y="703" width="188" height="43" rx="10" fill="#1f3c36" stroke="#498474" stroke-width="1"/>
+<text x="950.0" y="731.5" fill="#f4f7ff" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">Checkpoints</text>
+<text x="54" y="798" fill="#a2b4d9" font-size="13" font-weight="700" text-anchor="start" letter-spacing="1.45">ARQUITETURA PROPOSTA</text>
+</g></svg>
