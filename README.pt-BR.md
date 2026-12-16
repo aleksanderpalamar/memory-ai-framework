@@ -14,6 +14,22 @@ Quando troco de agente no meio de uma tarefa, preciso explicar o que já mudou, 
 
 A proposta é vincular a memória ao projeto. O agente que assume a tarefa recebe o contexto necessário para continuar, enquanto o histórico fica disponível separadamente.
 
+## Como o framework resolve o problema do `Note.md`
+
+A coluna do framework descreve o que está previsto no projeto, não funcionalidades já implementadas.
+
+| Característica | `Note.md` | Framework |
+| --- | --- | --- |
+| Registro de atividade | Manual | Automatizado |
+| Recuperação de contexto | Leitura integral | Seletiva e contextual |
+| Histórico | Arquivo único | Eventos independentes |
+| Crescimento | Acumulação de texto | Consolidação de memórias |
+| Perda de dados | Ponto único de falha | Backups e recuperação |
+| Consumo de tokens | Crescente | Controlado |
+| Múltiplos agentes | Suporte limitado | Suporte nativo |
+| Rastreabilidade | Manual | Automática |
+| Continuidade de tarefas | Depende de instruções | Integrada ao framework |
+
 ## Arquitetura proposta
 
 - **Agentes de IA:** Claude Code, Codex e outros agentes registram e recuperam contexto de tarefas.
