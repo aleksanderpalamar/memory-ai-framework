@@ -14,6 +14,22 @@ When I switch agents mid-task, I have to explain what changed, which decisions I
 
 The framework would keep memory with the project. The next agent would get the context it needs to resume while the full history stays available separately.
 
+## From `Note.md` to shared memory
+
+The framework column describes the intended design, not features that are already implemented.
+
+| Feature | `Note.md` | Framework |
+| --- | --- | --- |
+| Activity logging | Manual | Automated |
+| Context retrieval | Read the entire file | Selective and context-aware |
+| History | One file | Independent events |
+| Growth | Text accumulates | Memory consolidation |
+| Data loss | Single point of failure | Backups and recovery |
+| Token usage | Grows as the file grows | Controlled |
+| Multiple agents | Limited support | Native support |
+| Traceability | Manual | Automatic |
+| Task continuity | Depends on instructions | Built into the framework |
+
 ## Proposed architecture
 
 - **AI agents:** Claude Code, Codex, and other agents save and retrieve task context.
